@@ -73,7 +73,7 @@ function renderResume({resumeProfile, resumeContact, resumeEntries, resumeSkills
   }
   skills.append(element('h2', resumeProfile.skillsHeading || 'Skills'), rows);
   const sections = [...groups.values()].map(group => group.section);
-  if (rows.childElementCount) sections.append(skills);
+  if (rows.childElementCount) sections.push(skills);
   if (resumeProfile.footer) sections.push(element('footer', resumeProfile.footer));
   document.querySelector('.wrap').replaceChildren(header, ...sections);
   document.title = resumeProfile.title || resumeProfile.name;
