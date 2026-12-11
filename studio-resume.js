@@ -22,6 +22,7 @@ function appendLink(node, entry, fallback) {
 function renderResume({resumeProfile, resumeContact, resumeEntries, resumeSkills}) {
   if (!resumeProfile?.name) return;
   const header = element('header');
+  const download = document.querySelector('.resume-download');
   const status = element('p', '', 'status');
   const dot = element('span', '', 'dot');
   dot.setAttribute('aria-hidden', 'true');
@@ -38,6 +39,7 @@ function renderResume({resumeProfile, resumeContact, resumeEntries, resumeSkills
   header.append(element('h1', resumeProfile.name), element('p', resumeProfile.intro, 'lede'));
   if (resumeProfile.status) header.append(status);
   if (contacts.childElementCount) header.append(contacts);
+  if (download) header.append(download.cloneNode(true));
 
   const groups = new Map();
   for (const entry of resumeEntries) {

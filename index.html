@@ -124,6 +124,24 @@ h1 {
 
 .contact { display: flex; flex-direction: column; gap: 0.55rem; }
 
+.resume-download {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  margin-top: 1.15rem;
+  padding: 0.45rem 0.9rem;
+  border: 1px solid var(--accent);
+  border-radius: 4px;
+  background: var(--accent-wash);
+  color: var(--accent);
+  font-family: var(--font-display);
+  font-weight: 700;
+  text-decoration: none;
+}
+.resume-download:hover { text-decoration: underline; }
+.resume-download:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
+
+
 .crow {
   display: flex;
   align-items: baseline;
@@ -224,7 +242,7 @@ footer {
   .wrap { padding-block: 3.5rem 4rem; }
 }
 </style>
-<script src="studio-resume.js?v=2" defer></script>
+<script src="studio-resume.js?v=3" defer></script>
 </head>
 <body>
 
@@ -242,6 +260,7 @@ footer {
     <div class="crow"><span class="ckey">LinkedIn</span><span class="cval"><a href="https://linkedin.com/in/shaktiman-choudhury">linkedin.com/in/shaktiman-choudhury</a></span></div>
     <div class="crow"><span class="ckey">Based</span><span class="cval">Turku, Finland. Finnish residence and work permit.</span></div>
   </div>
+  <a class="resume-download" href="/Shaktiman-Choudhury-Portfolio-Website/assets/Shaktiman-Choudhury-Resume.pdf" download>Download résumé PDF</a>
 </header>
 
 <section>
