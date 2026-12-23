@@ -82,7 +82,7 @@ function renderResume({resumeProfile, resumeContact, resumeEntries, resumeSkills
   document.querySelector('meta[name="description"]').content = resumeProfile.description || resumeProfile.intro;
 }
 
-fetch('/Shaktiman-Choudhury-Portfolio-Website/resume-content.json', {cache: 'no-cache'})
+fetch('https://shaktimanchoudhury.dev/resume-content.json', {cache: 'no-cache'})
   .then(response => response.ok ? response.json() : null)
   .then(data => { if (data) renderResume(data); })
   .catch(() => { /* Keep the static résumé available if the content feed is offline. */ });
